@@ -1,0 +1,219 @@
+*{
+    margin:0;
+    padding:0;
+    text-decoration: none;
+}
+body{
+    background-color:#CAF1DE;
+}
+
+.navbar{
+    background: #D3d3d3; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; padding-right: 15px; padding-left: 15px;
+}
+.navdiv{
+    display: flex; align-items: center; justify-content: space-between;
+}
+.logo a{
+    font-size: 35px; font-weight: 500; color : rgb(6, 213, 250);
+
+}
+.logo span{
+    color: black;
+}
+li {
+     list-style: none; display: inline-block;
+}
+li a{
+    color:black; font-size: 18px; font-weight: bold; margin-right: 25px;
+}
+ul li{
+    display:inline-block;
+    position:relative;
+}
+ul li a{
+    display:block;
+    padding:20px 25px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 20px;
+}
+ul li ul.dropdown li{
+    display: block;
+}
+ul li ul.dropdown{
+    width:100%;
+    background:#D3d3d3;
+    position: absolute;
+    z-index:999;
+    display:none;
+}
+ul li:hover ul.dropdown{
+    display:block;
+}
+ul li ul.dropdown1 li{
+    display: block;
+}
+ul li ul.dropdown1{
+    width:100%;
+    background:#D3d3d3;
+    position: absolute;
+    z-index:999;
+    display:none;
+}
+ul li:hover ul.dropdown1{
+    display:block;
+}
+button{
+    background-color: black; margin-left: 10px; border-radius: 10px; padding: 10px; width: 90px;
+}
+button a{
+    color: white; font-weight: bold; font-size: 15px;
+}
+.container16{
+height:280px;
+width:1100px;
+margin-left:100px;
+align-items: center;
+border-radius: 10px;
+background-color:#9ac0b6;
+   
+}
+
+.surbhi{
+    width:280px;
+    height:280px;
+    margin-top: 15px;
+    margin-left: 5px;
+    background-image: url("surbhi.jpg");
+    border-radius: 5px;
+    background-size:cover; 
+    text-align: center;
+    
+
+}
+#ka{
+    position:relative; left:300px; top: -100px;
+}
+#subh{
+    position:relative; left:510px; top: -259.5px;
+}
+.container17{
+height:280px;
+width:1100px;
+margin-left:100px;
+align-items: center;
+border-radius: 10px;
+background-color:#9ac0b6;
+    }
+    
+.satkar{
+    width:280px;
+    height:280px;
+    margin-top: 15px;
+    margin-left: 5px;
+    background-image: url("satkar.jpg");
+    border-radius: 5px;
+    background-size:cover; 
+    text-align: center;
+    
+
+}
+#aa{
+    position:relative; left:300px; top: -100px;
+}
+#sat{
+    position:relative; left:510px; top: -232.9px;
+}
+.container18{
+    height:280px;
+    width:1100px;
+    margin-left:100px;
+    align-items: center;
+    border-radius: 10px;
+    background-color:#9ac0b6;
+        }
+    
+.stanza{
+    width:280px;
+    height:280px;
+    margin-top: 15px;
+    margin-left: 5px;
+    background-image: url("stanza.jpg");
+    border-radius: 5px;
+    background-size:cover; 
+    text-align: center;
+    
+
+}
+#qw{
+    position:relative; left:300px; top: -100px;
+}
+#st{
+    position:relative; left:510px; top: -288px;
+}
+.container19{
+    height:280px;
+    width:1100px;
+    margin-left:100px;
+    align-items: center;
+    border-radius: 10px;
+    background-color:#9ac0b6;
+ 
+   
+}
+    
+.aranya{
+    width:280px;
+    height:280px;
+    margin-top: 15px;
+    margin-left: 5px;
+    background-image: url("aranya.jpg");
+    border-radius: 5px;
+    background-size:cover; 
+    text-align: center;
+    
+
+}
+#aq{
+    position:relative; left:300px; top: -100px;
+}
+#ar{
+    position:relative; left:510px; top: -234px;
+}
+.container20{
+    height:280px;
+    width:1100px;
+    margin-left:100px;
+    align-items: center;
+    border-radius: 10px;
+    background-color:#9ac0b6;
+    }
+    
+.stanza{
+    width:280px;
+    height:280px;
+    margin-top: 15px;
+    margin-left: 5px;
+    background-image: url("stanza.jpg");
+    border-radius: 5px;
+    background-size:cover; 
+    text-align: center;
+    
+
+}
+#as{
+    position:relative; left:300px; top: -100px;
+}
+#sta{
+    position:relative; left:510px; top: -289px;
+}
+footer{
+    background-color: #A3D5FF;
+   
+    
+}
+#ab{
+    display:flex;
+    justify-content: center;
+    justify-content: space-evenly;
+}
